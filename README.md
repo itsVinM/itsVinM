@@ -1,5 +1,3 @@
-no## Featured Projects
-
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | **[rv64vm](https://github.com/itsVinM/rv64vm)** | RV64IMA RISC-V virtual machine in pure Rust with a freestanding C11 kernel; boots xv6, Linux, and custom S-mode kernels. | ![Rust](https://img.shields.io/badge/Rust-E43717?style=flat-square&logo=rust&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
