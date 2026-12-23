@@ -1,3 +1,15 @@
+<div align="center">
+
+# itsVinM
+
+**I build software where the abstraction ends.**
+
+RISC-V virtual machines, cycle-accurate Game Boy emulation, Linux isolation tools, and bare-metal firmware.
+
+</div>
+
+---
+
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | **[rv64vm](https://github.com/itsVinM/rv64vm)** | RV64IMA RISC-V virtual machine in pure Rust with a freestanding C11 kernel; boots xv6, Linux, and custom S-mode kernels. | ![Rust](https://img.shields.io/badge/Rust-E43717?style=flat-square&logo=rust&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
@@ -10,14 +22,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=itsVinM&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=00000000&title_color=0969da&text_color=57606a&icon_color=0969da" height="170" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsVinM&layout=compact&hide_border=true&langs_count=6&bg_color=00000000&title_color=0969da&text_color=57606a" height="170" alt="Most used languages" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=itsVinM&hide_border=true&background=00000000&title_color=0969da&text_color=57606a&ring=0969da&fire=0969da&currStreakLabel=0969da" height="170" alt="GitHub streak" />
 
 </div>
 
