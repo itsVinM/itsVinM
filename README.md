@@ -10,7 +10,14 @@
 
 <div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=itsVinM&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=00000000&title_color=0969da&text_color=57606a&icon_color=0969da" height="170" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsVinM&layout=compact&hide_border=true&langs_count=6&bg_color=00000000&title_color=0969da&text_color=57606a" height="170" alt="Most used languages" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=itsVinM&hide_border=true&background=00000000&title_color=0969da&text_color=57606a&ring=0969da&fire=0969da&currStreakLabel=0969da" height="170" alt="GitHub streak" />
 
 </div>
 
